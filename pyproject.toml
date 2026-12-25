@@ -1,0 +1,28 @@
+[project]
+name = "marketing-mix-modeling"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "rajivsresearch", email = "rajivsresearch@gmail.com" }
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "arviz>=1.4.0",
+    "arviz-plots>=1.4.0",
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pymc-extras>=0.18.0",
+    "pymc-marketing>=1.6.1",
+    "seaborn>=0.13.2",
+    "xarray>=2026.12.0",
+]
+
+[project.scripts]
+marketing-mix-modeling = "marketing_mix_modeling:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
